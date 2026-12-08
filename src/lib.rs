@@ -3,7 +3,7 @@ mod iterator;
 
 use pyo3::prelude::*;
 
-use document::{decode, encode, ReliableTxtDocument};
+use document::{ReliableTxtDocument, decode, encode};
 use iterator::ReliableTxtCharIterator;
 
 #[pymodule]
