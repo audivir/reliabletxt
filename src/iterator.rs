@@ -13,7 +13,10 @@ pub struct ReliableTxtCharIterator {
 impl ReliableTxtCharIterator {
     #[new]
     fn new(text: &str) -> Self {
-        Self { chars: text.chars().collect(), ix: 0 }
+        Self {
+            chars: text.chars().collect(),
+            ix: 0,
+        }
     }
 
     #[getter]

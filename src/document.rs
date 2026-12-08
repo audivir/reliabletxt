@@ -80,6 +80,9 @@ impl ReliableTxtDocument {
     fn load(py: Python<'_>, file_path: PathBuf) -> PyResult<Self> {
         let content = fs::read(file_path)?;
         let text = decode(py, &content)?;
-        Ok(Self { text, read_only: false })
+        Ok(Self {
+            text,
+            read_only: false,
+        })
     }
 }
